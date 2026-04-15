@@ -1,0 +1,26 @@
+[
+    {
+        "id" : 1,
+        "nombre": "playstation",
+        "precio":10000,
+        "img":"https://http2.mlstatic.com/D_NQ_NP_797532-MLA51827540871_102022-O.jpg",
+       
+        "cantidad":1
+    },
+{   
+    "id":2,
+    "nombre":"volante",
+    "precio":10000,
+    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs3lqj7QUcGEC3Ml6B61eu97NXYnqVUp3Ebw&usqp=CAU"   , 
+    "cantidad":1
+},
+
+{   "id":3,
+    "nombre":"vr",
+    "precio":10000,
+    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy17zvsYccVkxVfo6UsHpmWml-WKm-gjr3zw&usqp=CAU",
+    "cantidad":1
+
+}
+
+]
